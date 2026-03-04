@@ -1,0 +1,28 @@
+@import "tailwindcss";
+body {
+  @apply bg-[#FFF8F1] text-[#1F2937] font-sans;
+}
+
+a {
+  @apply transition-colors duration-300;
+}
+
+button {
+  @apply transition-all duration-300 transform hover:scale-105;
+}
+
+img {
+  @apply rounded-lg;
+}
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeInDown { animation: fadeInDown 1s ease-out forwards; }
+.animate-fadeInUp { animation: fadeInUp 1s ease-out forwards; }
